@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EMBOBA TÉ | Tapioca, Sago de Mango, Crepas y Postres en Tlapacoyan</title>
+    <meta name="description"
+        content="¡Bebe fresco, mantente fresco! Bebidas con tapioca, sago de mango, crepas, postres y promociones en Tlapacoyan, Ver. Pedidos por WhatsApp y servicio a domicilio." />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- Barra Superior Animada -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span><i class="fa-solid fa-location-dot"></i> Tlapacoyan, Veracruz</span>
+            <span class="pulse-promo"><i class="fa-solid fa-fire"></i> HOY: 2x1 en Tapioca Clásica de 3:00 a 6:00
+                PM</span>
+            <span><i class="fa-regular fa-clock"></i> 12:00 PM – 10:30 PM • <i class="fa-solid fa-motorcycle"></i> Envío
+                a Domicilio</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo">
+                <div class="logo-badge">
+                    <i class="fa-solid fa-mug-saucer"></i>
+                    <span class="boba-dot d1"></span>
+                    <span class="boba-dot d2"></span>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">EMBOBA TÉ</span>
+                    <span class="brand-tag">¡Bebe fresco, mantente fresco!</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#promociones" class="nav-link">Promociones</a></li>
+                    <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+                    <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                    <li><a href="#galeria" class="nav-link">Galería</a></li>
+                    <li><a href="#cotizacion" class="nav-link">Cotizar Evento</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-trigger" id="openCartBtn" aria-label="Abrir carrito de pedido">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                    <span class="cart-label-desktop">Mi Pedido</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section con Fondo de Stock & Burbujas Flotantes -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=1920&q=85"
+                alt="Bebidas con tapioca, sago de mango y postres Emboba Té" />
+            <div class="hero-overlay"></div>
+        </div>
+
+        <!-- Partículas decorativas tipo perlas de tapioca -->
+        <div class="boba-particles" aria-hidden="true">
+            <span class="pearl p1"></span>
+            <span class="pearl p2"></span>
+            <span class="pearl p3"></span>
+            <span class="pearl p4"></span>
+            <span class="pearl p5"></span>
+        </div>
+
+        <div class="container hero-grid">
+            <div class="hero-content fade-in">
+                <div class="hero-pill">
+                    <span class="live-dot"></span> Abierto en Tlapacoyan, Ver. • 12:00 PM – 10:30 PM
+                </div>
+
+                <h1 class="hero-title">
+                    ¡Bebe fresco, <br><span>mantente fresco!</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    La experiencia más antojable en <strong>bebidas con tapioca, sago de mango natural, crepas
+                        artesanales y postres</strong>. Personaliza tus toppings y pide directo por WhatsApp hasta la
+                    puerta de tu casa.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#catalogo" class="btn btn-primary btn-lg">
+                        <i class="fa-solid fa-martini-glass-citrus"></i> Ver Catálogo Completo
+                    </a>
+                    <button type="button" class="btn btn-whatsapp btn-lg" id="heroQuickWhatsapp">
+                        <i class="fa-brands fa-whatsapp"></i> Pedir por WhatsApp
+                    </button>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-box">
+                        <strong>+15</strong>
+                        <span>Sabores & Postres</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box">
+                        <strong>100%</strong>
+                        <span>Tapioca Fresca</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box">
+                        <strong>30 min</strong>
+                        <span>Entrega Rápida</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarjeta Destacada Interactiva en Hero -->
+            <div class="hero-showcase fade-in">
+                <div class="showcase-card">
+                    <div class="showcase-badge">🔥 Top Ventas Tlapacoyan</div>
+                    <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=800&q=80"
+                        alt="Sago de Mango Especial" />
+                    <div class="showcase-info">
+                        <div class="showcase-top">
+                            <h3>Sago de Mango Cremoso</h3>
+                            <span class="showcase-price">$75</span>
+                        </div>
+                        <p>Pulpa natural de mango, leche de coco, perlas de sago y trozos frescos.</p>
+                        <button class="btn btn-dark btn-full quick-add-btn" data-id="sago-mango"
+                            data-name="Sago de Mango Cremoso" data-price="75">
+                            <i class="fa-solid fa-plus"></i> Agregar al Pedido ($75)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cinta Infinita en Movimiento (Marquee) -->
+    <div class="marquee-strip">
+        <div class="marquee-track">
+            <span>🧋 BEBIDAS CON TAPIOCA</span>
+            <span>🥭 SAGO DE MANGO NATURAL</span>
+            <span>🥞 CREPAS RECIÉN HECHAS</span>
+            <span>🍨 POSTRES ARTESANALES</span>
+            <span>🛵 SERVICIO A DOMICILIO EN TLAPACOYAN</span>
+            <span>✨ ¡BEBE FRESCO, MANTENTE FRESCO!</span>
+            <span>🧋 BEBIDAS CON TAPIOCA</span>
+            <span>🥭 SAGO DE MANGO NATURAL</span>
+            <span>🥞 CREPAS RECIÉN HECHAS</span>
+            <span>🍨 POSTRES ARTESANALES</span>
+            <span>🛵 SERVICIO A DOMICILIO EN TLAPACOYAN</span>
+            <span>✨ ¡BEBE FRESCO, MANTENTE FRESCO!</span>
+        </div>
+    </div>
+
+    <!-- Sección de Promociones -->
+    <section class="promos-section section-padding" id="promociones">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <span class="section-subtitle">Promociones Activas</span>
+                <h2 class="section-title">Combos y cupones que se antojan el doble</h2>
+                <p class="section-desc">Activa un cupón con un clic para aplicarlo automáticamente en tu carrito de
+                    WhatsApp.</p>
+            </div>
+
+            <div class="promos-grid fade-in">
+                <!-- Promo 1 -->
+                <div class="promo-card promo-yellow">
+                    <div class="promo-tag">Tardes Emboba</div>
+                    <h3>2x1 en Tapioca Clásica</h3>
+                    <p>Todos los martes y jueves de 3:00 PM a 6:00 PM en bebidas de 16 oz seleccionadas.</p>
+                    <div class="coupon-box">
+                        <code>EMBOBA2X1</code>
+                        <button class="btn-apply-coupon" data-code="EMBOBA2X1" data-discount="15">Aplicar 15%
+                            Desc.</button>
+                    </div>
+                </div>
+
+                <!-- Promo 2 -->
+                <div class="promo-card promo-dark">
+                    <div class="promo-tag tag-yellow">Combo Pareja</div>
+                    <h3>2 Sago de Mango + 1 Crepa</h3>
+                    <p>Disfruta dos Sago de Mango Especiales más una Crepa Suprema para compartir.</p>
+                    <div class="promo-price-row">
+                        <span class="old-price">$220</span>
+                        <span class="new-price">$185 MXN</span>
+                    </div>
+                    <button class="btn btn-primary btn-full quick-add-btn" data-id="combo-pareja"
+                        data-name="Combo Pareja (2 Sago + 1 Crepa)" data-price="185">
+                        <i class="fa-solid fa-bolt"></i> Agregar Combo ($185)
+                    </button>
+                </div>
+
+                <!-- Promo 3 -->
+                <div class="promo-card promo-beige">
+                    <div class="promo-tag">Antojo Dulce</div>
+                    <h3>Toppings Extra Gratis</h3>
+                    <p>En la compra de 3 o más bebidas con tapioca o crepas, lleva perlas extra sin costo.</p>
+                    <div class="coupon-box">
+                        <code>PERLASEXTRA</code>
+                        <button class="btn-apply-coupon" data-code="PERLASEXTRA" data-discount="10">Aplicar 10%
+                            Desc.</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo Extenso y Variado -->
+    <section class="catalog-section section-padding" id="catalogo">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <span class="section-subtitle">Menú & Servicios</span>
+                <h2 class="section-title">Catálogo Completo EMBOBA TÉ</h2>
+                <p class="section-desc">Explora nuestra variedad de bebidas con tapioca, sago de mango, crepas, postres
+                    y paquetes. Agrega lo que quieras y envía tu orden por WhatsApp.</p>
+            </div>
+
+            <!-- Barra de Búsqueda y Filtros -->
+            <div class="catalog-controls fade-in">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="catalogSearch" placeholder="Buscar tapioca, mango, taro, crepa, matcha..." />
+                </div>
+
+                <div class="filter-pills">
+                    <button class="filter-btn active" data-filter="all">Todos (12)</button>
+                    <button class="filter-btn" data-filter="tapioca">Bebidas con Tapioca</button>
+                    <button class="filter-btn" data-filter="sago">Sago de Mango & Frutales</button>
+                    <button class="filter-btn" data-filter="crepas">Crepas Artesanales</button>
+                    <button class="filter-btn" data-filter="postres">Postres & Extras</button>
+                </div>
+            </div>
+
+            <!-- Grid Dinámico del Catálogo -->
+            <div class="catalog-grid" id="catalogGrid"></div>
+        </div>
+    </section>
+
+    <!-- Sobre la Empresa (Con fondo de stock sutil) -->
+    <section class="about-section section-padding" id="nosotros">
+        <div class="container about-grid">
+            <div class="about-visuals fade-in">
+                <div class="about-img-main">
+                    <img src="https://images.unsplash.com/photo-1525803377221-4f6ccdaa5133?auto=format&fit=crop&w=900&q=80"
+                        alt="Preparación artesanal Emboba Té" />
+                </div>
+                <div class="about-img-float">
+                    <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=600&q=80"
+                        alt="Crepas y postres" />
+                </div>
+                <div class="about-badge-card">
+                    <i class="fa-solid fa-heart"></i>
+                    <div>
+                        <strong>+2,220 Seguidores</strong>
+                        <span>Comunidad en Tlapacoyan, Ver.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content fade-in">
+                <span class="section-subtitle">Nuestra Esencia</span>
+                <h2 class="section-title">Creamos bebidas que refrescan y postres que enamoran</h2>
+                <p>
+                    En <strong>EMBOBA TÉ</strong> somos una marca orgullosamente ubicada en <strong>Tlapacoyan,
+                        Veracruz</strong>, dedicada a preparar bebidas con tapioca estilo oriental, sago de mango
+                    cremoso, crepas recién salidas de la plancha y postres irresistibles.
+                </p>
+                <p>
+                    Cada día cocemos nuestras perlas de tapioca desde cero para lograr esa textura suave y masticable
+                    perfecta, combinándolas con fruta natural, tés aromáticos y leches cremosas bajo nuestro sello:
+                    <em>"¡Bebe fresco, mantente fresco!"</em>.
+                </p>
+
+                <div class="services-mini-grid">
+                    <div class="service-box">
+                        <i class="fa-solid fa-motorcycle"></i>
+                        <h4>Servicio a Domicilio</h4>
+                        <p>Entregas rápidas en Tlapacoyan de 12:00 PM a 10:30 PM.</p>
+                    </div>
+                    <div class="service-box">
+                        <i class="fa-solid fa-champagne-glasses"></i>
+                        <h4>Barra para Eventos</h4>
+                        <p>Paquetes personalizados para cumpleaños, escuelas y reuniones.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de Imágenes -->
+    <section class="gallery-section section-padding" id="galeria">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <span class="section-subtitle">Galería Antojable</span>
+                <h2 class="section-title">Nuestras creaciones en detalle</h2>
+            </div>
+
+            <div class="gallery-masonry fade-in">
+                <div class="gal-card tall" data-caption="Brown Sugar Tapioca con perlas caramelizadas">
+                    <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=800&q=80"
+                        alt="Tapioca Milk Tea" />
+                    <div class="gal-info"><span>Brown Sugar Tapioca</span></div>
+                </div>
+                <div class="gal-card" data-caption="Sago de Mango Tropical con fruta fresca">
+                    <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=800&q=80"
+                        alt="Sago de Mango" />
+                    <div class="gal-info"><span>Sago de Mango</span></div>
+                </div>
+                <div class="gal-card" data-caption="Crepas dulces con Nutella, fresa y plátano">
+                    <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=800&q=80"
+                        alt="Crepa Dulce" />
+                    <div class="gal-info"><span>Crepas Artesanales</span></div>
+                </div>
+                <div class="gal-card wide" data-caption="Matcha Latte y Taro Frappe con Tapioca">
+                    <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=1000&q=80"
+                        alt="Matcha Bubble Tea" />
+                    <div class="gal-info"><span>Matcha & Taro Frappe</span></div>
+                </div>
+                <div class="gal-card" data-caption="Postres fríos y vasos dulces de temporada">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80"
+                        alt="Postres" />
+                    <div class="gal-info"><span>Postres Emboba</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cotización para Eventos y Pedidos Especiales -->
+    <section class="quote-section section-padding" id="cotizacion">
+        <div class="container">
+            <div class="quote-container fade-in">
+                <div class="quote-left">
+                    <span class="section-subtitle">Cotizador de Eventos</span>
+                    <h2 class="section-title">Lleva EMBOBA TÉ a tu fiesta o reunión</h2>
+                    <p>
+                        Calcula al instante el presupuesto para tu evento en Tlapacoyan o arma un pedido grupal con
+                        precio especial y envíalo directo por WhatsApp.
+                    </p>
+
+                    <div class="quote-perks">
+                        <div><i class="fa-solid fa-circle-check"></i> Vasos sellados y popotes gruesos incluidos</div>
+                        <div><i class="fa-solid fa-circle-check"></i> Personalización de sabores y toppings</div>
+                        <div><i class="fa-solid fa-circle-check"></i> 12% de descuento a partir de 15 piezas</div>
+                    </div>
+
+                    <div class="quote-total-display">
+                        <span>Estimado de Cotización:</span>
+                        <strong id="eventEstimate">$780 MXN</strong>
+                        <small id="eventDiscountTag">Incluye 12 bebidas con tapioca</small>
+                    </div>
+                </div>
+
+                <form class="quote-form" id="eventQuoteForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="evName">Tu Nombre *</label>
+                            <input type="text" id="evName" placeholder="Ej. Carlos Hernández" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="evDate">Fecha del Evento / Pedido *</label>
+                            <input type="date" id="evDate" required />
+                        </div>
+                    </div>
+
+                    <div class="form-row three-cols">
+                        <div class="form-group">
+                            <label for="evTapioca">Bebidas Tapioca ($65)</label>
+                            <input type="number" id="evTapioca" min="0" value="12" />
+                        </div>
+                        <div class="form-group">
+                            <label for="evSago">Sago de Mango ($75)</label>
+                            <input type="number" id="evSago" min="0" value="0" />
+                        </div>
+                        <div class="form-group">
+                            <label for="evCrepas">Crepas/Postres ($70)</label>
+                            <input type="number" id="evCrepas" min="0" value="0" />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="evDetails">Detalles, sabores y dirección en Tlapacoyan</label>
+                        <textarea id="evDetails" rows="3"
+                            placeholder="Ej. 6 Brown Sugar, 6 Taro, entrega a las 5:00 PM en Colonia Centro..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-whatsapp btn-full btn-lg">
+                        <i class="fa-brands fa-whatsapp"></i> Enviar Cotización por WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contáctanos y Redes Sociales -->
+    <section class="contact-section section-padding" id="contacto">
+        <div class="container">
+            <div class="section-header text-center fade-in">
+                <span class="section-subtitle">Contáctanos</span>
+                <h2 class="section-title">¡Mándanos mensaje para ordenar!</h2>
+                <p class="section-desc">Estamos listos para atender tu pedido por WhatsApp o en nuestras redes sociales
+                    oficiales.</p>
+            </div>
+
+            <div class="social-cards-grid fade-in">
+                <div class="info-card">
+                    <div class="icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+                    <h3>Tlapacoyan, Ver.</h3>
+                    <p>Horario: <strong>12:00 PM – 10:30 PM</strong><br>Servicio a domicilio y para llevar</p>
+                    <span class="live-status" id="liveStoreStatus">Verificando...</span>
+                </div>
+
+                <a href="https://wa.me/5212250000000?text=Hola%20EMBOBA%20T%C3%89%2C%20quisiera%20hacer%20un%20pedido"
+                    target="_blank" rel="noopener noreferrer" class="info-card interactive-social wa-card">
+                    <div class="icon-circle"><i class="fa-brands fa-whatsapp"></i></div>
+                    <h3>WhatsApp Pedidos</h3>
+                    <p>Respuesta rápida para envíos a domicilio y promociones del día.</p>
+                    <span class="card-cta">Ordenar por WhatsApp <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <a href="https://www.instagram.com/embo_bate" target="_blank" rel="noopener noreferrer"
+                    class="info-card interactive-social">
+                    <div class="icon-circle"><i class="fa-brands fa-instagram"></i></div>
+                    <h3>@embo_bate</h3>
+                    <p>Síguenos en Instagram, mira nuestras historias y manda DM directo.</p>
+                    <span class="card-cta">Abrir Instagram <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <a href="https://www.facebook.com/search/top?q=Emboba%20T%C3%A9" target="_blank"
+                    rel="noopener noreferrer" class="info-card interactive-social">
+                    <div class="icon-circle"><i class="fa-brands fa-facebook-f"></i></div>
+                    <h3>Emboba Té</h3>
+                    <p>Encuéntranos en Facebook para novedades, menú y reseñas.</p>
+                    <span class="card-cta">Abrir Facebook <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <a href="https://www.tiktok.com/@emboba.t" target="_blank" rel="noopener noreferrer"
+                    class="info-card interactive-social">
+                    <div class="icon-circle"><i class="fa-brands fa-tiktok"></i></div>
+                    <h3>@emboba.t</h3>
+                    <p>Disfruta nuestros videos preparando bebidas con tapioca y crepas.</p>
+                    <span class="card-cta">Ver TikTok <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-col">
+                <div class="logo footer-logo">
+                    <div class="logo-badge"><i class="fa-solid fa-mug-saucer"></i></div>
+                    <div class="logo-text">
+                        <span class="brand-name">EMBOBA TÉ</span>
+                        <span class="brand-tag">¡Bebe fresco, mantente fresco!</span>
+                    </div>
+                </div>
+                <p>Bebidas con tapioca, sago de mango, crepas y postres artesanales en Tlapacoyan, Veracruz.</p>
+                <div class="footer-social-row">
+                    <a href="https://www.instagram.com/embo_bate" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/search/top?q=Emboba%20T%C3%A9" target="_blank"
+                        rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.tiktok.com/@emboba.t" target="_blank" rel="noopener noreferrer"
+                        aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://wa.me/5212250000000" target="_blank" rel="noopener noreferrer"
+                        aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Explorar</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#promociones">Promociones</a></li>
+                    <li><a href="#catalogo">Catálogo Completo</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#cotizacion">Cotizar Evento</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Categorías</h4>
+                <ul>
+                    <li><a href="#catalogo">Bebidas con Tapioca</a></li>
+                    <li><a href="#catalogo">Sago de Mango</a></li>
+                    <li><a href="#catalogo">Crepas Dulces y Saladas</a></li>
+                    <li><a href="#catalogo">Postres y Combos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Atención y Horario</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Tlapacoyan, Veracruz, México</p>
+                <p><i class="fa-regular fa-clock"></i> Lunes a Domingo: 12:00 PM – 10:30 PM</p>
+                <p><i class="fa-solid fa-motorcycle"></i> Servicio a domicilio disponible</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <span>&copy; <span id="year"></span> EMBOBA TÉ. Todos los derechos reservados.</span>
+                <span>Tlapacoyan, Ver. • ¡Bebe fresco, mantente fresco!</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Carrito Lateral (Drawer) para Venta por WhatsApp -->
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de compras">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Tu Pedido Emboba</h3>
+            <button class="close-cart" id="closeCartBtn" aria-label="Cerrar carrito">&times;</button>
+        </div>
+
+        <div class="cart-body" id="cartItemsContainer">
+            <p class="empty-cart-msg">Tu carrito está vacío. ¡Agrega tus bebidas con tapioca, sago de mango o crepas
+                favoritas!</p>
+        </div>
+
+        <div class="cart-footer">
+            <!-- Cupón -->
+            <div class="cart-coupon-row">
+                <input type="text" id="couponInput" placeholder="Cupón (ej. EMBOBA2X1)" />
+                <button type="button" id="applyCouponBtn">Aplicar</button>
+            </div>
+            <small id="couponFeedback" class="coupon-feedback"></small>
+
+            <!-- Datos de entrega -->
+            <div class="cart-delivery-fields">
+                <input type="text" id="waCustomerName" placeholder="Tu nombre *" />
+                <select id="waDeliveryMode">
+                    <option value="Servicio a Domicilio">🛵 Servicio a Domicilio (Tlapacoyan)</option>
+                    <option value="Recoger en Tienda">🏪 Pasar a recoger</option>
+                </select>
+                <input type="text" id="waAddress" placeholder="Colonia / Calle / Referencias" />
+            </div>
+
+            <div class="cart-totals">
+                <div class="total-line"><span>Subtotal:</span> <span id="cartSubtotal">$0 MXN</span></div>
+                <div class="total-line discount-line" id="discountRow" hidden><span>Descuento:</span> <span
+                        id="cartDiscount">-$0 MXN</span></div>
+                <div class="total-line grand-total"><span>Total a pagar:</span> <span id="cartGrandTotal">$0 MXN</span>
+                </div>
+            </div>
+
+            <button type="button" class="btn btn-whatsapp btn-full btn-lg" id="checkoutWhatsappBtn">
+                <i class="fa-brands fa-whatsapp"></i> Enviar Pedido por WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <img src="" alt="Vista ampliada" id="lightboxImg" />
+        <p id="lightboxCaption"></p>
+    </div>
+
+    <!-- Toast de Notificación -->
+    <div class="toast" id="toast">Producto agregado a tu pedido</div>
+
+    <!-- Botón Flotante WhatsApp -->
+    <button type="button" class="floating-wa" id="floatingCartBtn" aria-label="Ver pedido WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>Pedir (<span id="floatCount">0</span>)</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
